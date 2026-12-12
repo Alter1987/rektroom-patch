@@ -1,0 +1,8 @@
+/target
+# Generated distribution archives and staging
+/dist/staging/
+*.zip
+# RSA key material for the voice (Tachyon) handshake. The private key belongs on the voice server
+# only — never in the repo or a release.
+pub.xml
+priv.xml
