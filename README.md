@@ -1,12 +1,11 @@
 # RektRoom game patch
 
-A Rust rewrite of RektRoom's game patch for **Rec Room client 20260323.14**, ported from the
-MIT-licensed [`recflare/patch-2026`](https://github.com/recflare/patch-2026) (© 2026 dukedotdev).
+A Rust pach of RecRoom game patch for **Rec Room client 20260323.14** 
 It points the game at RektRoom's servers and restores the features the official backend used to
 drive. The original game files are left untouched; the patch loads at launch and is never written
 into the install.
 
-It is its own thing: every default address is under `rektroom.dev`, and it carries no RecFlare
+It is its own thing: every default address is under `rektroom.dev`, and it carries no RecRoom
 address or key.
 
 ## What's in the box
