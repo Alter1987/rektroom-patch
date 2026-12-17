@@ -19,6 +19,8 @@ jobs:
           targets: x86_64-pc-windows-msvc
       - run: cargo test --workspace
       - run: python tools/release.py
+        env:
+          TACHYON_PUBLIC_KEY: ${{ vars.TACHYON_PUBLIC_KEY }}
       - uses: actions/upload-artifact@v4
         with:
           name: 2026Patch-x64
@@ -41,6 +43,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
       - run: python tools/release.py ${{ github.ref_name }}
+        env:
+          # RektRoom's Tachyon PUBLIC key (Settings > Secrets and variables > Actions > Variables).
+          TACHYON_PUBLIC_KEY: ${{ vars.TACHYON_PUBLIC_KEY }}
       - name: Create release
         shell: pwsh
         env:
